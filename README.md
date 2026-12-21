@@ -73,7 +73,7 @@ Badgebar needs no permissions. It reads only the badges of the apps you add, and
 
 macOS keeps the badge of each running app in Launch Services, the part of macOS that tracks apps, and its built-in `lsappinfo` tool reports it. Once a second, Badgebar asks `lsappinfo` for the badges of the apps you added that are running, which takes a few milliseconds each.
 
-Only running apps have a badge there. A closed app pinned to the Dock can still show a badge in the Dock (Reminders does this), but Badgebar won't see it until the app runs.
+Only running apps have a badge there. A closed app pinned to the Dock can still show a badge in the Dock (Reminders does this), but Badgebar won't see it until the app runs. Doll behaves the same way.
 
 Badgebar doesn't use the Accessibility permission, unlike [Doll](https://github.com/xiaogdgenuine/Doll). Since macOS 27.3, that permission can be limited to chosen apps, and the Dock refuses apps that only have access to the Dock. Reading it would need access to every app.
 
