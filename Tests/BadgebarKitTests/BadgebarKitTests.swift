@@ -140,7 +140,7 @@ private let catalog = [
         #expect(plist["Label"] as? String == "io.github.badgebar")
         #expect(plist["ProgramArguments"] as? [String] == ["/Users/me/.local/bin/badgebar", "agent"])
         #expect(plist["RunAtLoad"] as? Bool == false)
-        // Must not use SuccessfulExit: it implies RunAtLoad, which would ignore `login off`.
+        // Must not use SuccessfulExit: it implies RunAtLoad, which would ignore `autostart off`.
         #expect(plist["KeepAlive"] as? [String: Bool] == ["Crashed": true])
         #expect(PropertyListSerialization.propertyList(plist, isValidFor: .xml))
     }

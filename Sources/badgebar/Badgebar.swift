@@ -15,7 +15,7 @@ struct Badgebar: ParsableCommand {
         version: badgebarVersion,
         subcommands: [
             Add.self, Remove.self, Edit.self, List.self,
-            Start.self, Stop.self, Restart.self, Status.self, Login.self,
+            Start.self, Stop.self, Restart.self, Status.self, Autostart.self,
             Uninstall.self, AgentCommand.self,
         ]
     )

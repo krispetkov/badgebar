@@ -6,7 +6,7 @@ When you work in full screen or keep the Dock hidden, you don't see the red badg
 
 Badgebar is a small command-line tool with a background service. It has no windows or settings screens: you set it up with a few commands.
 
-Inspired by [Doll](https://github.com/xiaogdgenuine/Doll) by xiaogdgenuine. Badgebar is a separate project, written from scratch.
+Inspired by [Doll](https://github.com/xiaogdgenuine/Doll) by xiaogdgenuine.
 
 ## Install
 
@@ -57,7 +57,7 @@ Click an app's icon in the menu bar to open the app.
 | `badgebar list [--json]` | The added apps and their current badges. |
 | `badgebar start`, `stop`, `restart` | Start or stop the background service. `stop` is also `exit` and `quit`. |
 | `badgebar status` | Whether Badgebar is running, and where its files are. |
-| `badgebar login on`, `off` | Start at login or not. It's on after the first `start`. |
+| `badgebar autostart on`, `off` | Start at login or not. It's on after the first `start`. |
 | `badgebar uninstall` | Remove the background service and Badgebar's files. |
 | `badgebar help [command]` | Help for every command. |
 
@@ -73,9 +73,9 @@ Badgebar needs no permissions. It reads only the badges of the apps you add, and
 
 macOS keeps the badge of each running app in Launch Services, the part of macOS that tracks apps, and its built-in `lsappinfo` tool reports it. Once a second, Badgebar asks `lsappinfo` for the badges of the apps you added that are running, which takes a few milliseconds each.
 
-Only running apps have a badge there. A closed app pinned to the Dock can still show a badge in the Dock (Reminders does this), but Badgebar won't see it until the app runs. Doll behaves the same way.
+Only running apps have a badge there. A closed app pinned to the Dock can still show a badge in the Dock (Reminders does this), but Badgebar won't see it until the app runs.
 
-Badgebar doesn't use the Accessibility permission, unlike [Doll](https://github.com/xiaogdgenuine/Doll). Since macOS 27.3, that permission can be limited to chosen apps, and the Dock refuses apps that only have access to the Dock. Reading it would need access to every app.
+Badgebar doesn't use or require the Accessibility permission.
 
 Badgebar's files:
 

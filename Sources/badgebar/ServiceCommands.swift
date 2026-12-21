@@ -14,7 +14,7 @@ struct Start: ParsableCommand {
         try Service.start()
         print("Badgebar started.")
         if firstStart {
-            print("It will also start at login. Turn that off with `badgebar login off`.")
+            print("It will also start at login. Turn that off with `badgebar autostart off`.")
         }
 
         if try Config.load().apps.isEmpty {
@@ -36,7 +36,7 @@ struct Stop: ParsableCommand {
         }
         print("Badgebar stopped.")
         if Service.startsAtLogin {
-            print("It will start again at login. Turn that off with `badgebar login off`.")
+            print("It will start again at login. Turn that off with `badgebar autostart off`.")
         }
     }
 }
@@ -67,7 +67,7 @@ struct Status: ParsableCommand {
     }
 }
 
-struct Login: ParsableCommand {
+struct Autostart: ParsableCommand {
     static let configuration = CommandConfiguration(abstract: "Turn starting at login on or off.")
 
     enum Setting: String, ExpressibleByArgument, CaseIterable {
